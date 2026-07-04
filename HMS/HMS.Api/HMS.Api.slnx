@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../../../../OneDrive/Desktop/Sajin/HMS/HMS.Api/HMS.Api.csproj" />
+  <Project Path="../../../../../../OneDrive/Desktop/Sajin/HMS/HMS.Application/HMS.Application.csproj" />
+  <Project Path="../../../../../../OneDrive/Desktop/Sajin/HMS/HMS.Domain/HMS.Domain.csproj" />
+  <Project Path="../../../../../../OneDrive/Desktop/Sajin/HMS/HMS.Infrastructure/HMS.Infrastructure.csproj" />
+</Solution>
